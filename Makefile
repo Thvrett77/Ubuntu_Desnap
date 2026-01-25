@@ -7,7 +7,7 @@ TARGET = ubuntu-desnap
 all: $(TARGET)
 
 $(TARGET): main.c
-	$(CC) ubuntu-desnap-gui.c -o $(TARGET) $(CFLAGS) $(LIBS)
+	$(CC) main.c -o $(TARGET) $(CFLAGS) $(LIBS)
 
 clean:
 	rm -f $(TARGET)
