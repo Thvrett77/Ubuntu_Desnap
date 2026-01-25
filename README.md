@@ -5,7 +5,7 @@
 - [x] It Removes Snaps from Ubuntu
 - [x] it Installs Recommended Software (Optional)
 - [x] It Replaces Firefox With LibreWolf
-- [ ] It Has Graphical User Interface
+- [x] It Has Graphical User Interface
 
 > Note: This Tool Will Be Regularly Updated And It Will Provide A Clean Expirience For New Users Consider Contributing To This Project!
 
