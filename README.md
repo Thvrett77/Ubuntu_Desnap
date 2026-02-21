@@ -15,5 +15,4 @@
 > To Run The Executable Open The Terminal And Type "./Desnap-Linux-X64"
 
 
-**My Youtube Channel Consider Subscribing** [Youtube](youtube.com/@thvrett77).
 
