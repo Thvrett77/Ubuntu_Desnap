@@ -7,7 +7,7 @@
 - [x] It Replaces Firefox With LibreWolf
 - [x] It Has Graphical User Interface
 
-> Note: This Tool Will Be Regularly Updated And It Will Provide A Clean Expirience For New Users Consider Contributing To This Project!
+> Note: This Tool Will Be Regularly Updated And It Will Provide A Clean Experience For New Users Consider Contributing To This Project!
 
 
 
